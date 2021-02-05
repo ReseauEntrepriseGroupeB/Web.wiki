@@ -1,4 +1,4 @@
-# Site Web
+
 ## Font-End
 Nous avons décidé de réaliser notre site web front-end grâce à Angular. Cela nous permet de réaliser un full-stack en Java-script, afin de garantir la meilleure compatibilité avec le back-end.
 ## Back-end
